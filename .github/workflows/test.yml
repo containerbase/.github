@@ -49,7 +49,7 @@ jobs:
     runs-on: ubuntu-latest
     timeout-minutes: 10
     container:
-      image: ghcr.io/renovatebot/renovate:45.25.0@sha256:649f85f5fccae41ccccd27fba1338d118c645478ac70a02c9bf9326682ea8da9
+      image: ghcr.io/renovatebot/renovate:45.25.1@sha256:515f802e89d1f768f1bfdf3b08c4c64f4e4b8724109a65f9095e20acd475a58d
       # github hosted runners are running as `1001:127` (ubuntu:docker)
       options: -u 1001:0 --group-add 1000 --group-add 12021 --group-add 127
     env:
