@@ -12,6 +12,10 @@
   "statusCheckWhen": {
     "artifactError": "always"
   },
+  "dependencyDashboard": {
+    "pinned": true,
+    "groupByBaseBranch": true
+  },
   "packageRules": [
     {
       "description": "Wait 7 days for runtime dependencies, so published packages never require a younger version. Only package files with a version, private ones have none, see https://github.com/renovatebot/renovate/discussions/47951",
