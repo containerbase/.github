@@ -27,7 +27,7 @@ jobs:
       MISE_EXEC_AUTO_INSTALL: 'false'
     steps:
       - name: ⚙️ Setup
-        uses: containerbase/internal-tools/setup@9ccf03b4039f815850241e07d1617c85a5e3a1c2 # v5.6.9
+        uses: containerbase/internal-tools/setup@a17a345c60e81f9e2f322ef99ddf51e1eb9eebf9 # v5.6.11
         with:
           save-cache: true
 
